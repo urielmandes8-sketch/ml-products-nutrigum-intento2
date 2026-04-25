@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrigum | Suplementos en Gomitas</title>
+    <style>
+        :root {
+            --primary-color: #000000;
+            --accent-color: #d4ff00; /* Color característico de la marca */
+            --text-dark: #1a1a1a;
+            --text-light: #666;
+            --bg-gray: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height: 1.6; color: var(--text-dark); }
+
+        /* Barra de Anuncios */
+        .promo-bar { background: var(--primary-color); color: var(--white); text-align: center; padding: 8px; font-size: 13px; font-weight: bold; letter-spacing: 1px; }
+
+        /* Navegación */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; border-bottom: 1px solid #eee; position: sticky; top: 0; background: var(--white); z-index: 1000; }
+        .logo { font-size: 22px; font-weight: 900; letter-spacing: -1px; }
+        .nav-icons { display: flex; gap: 20px; font-size: 20px; }
+
+        /* Contenedor de Producto */
+        .product-section { display: flex; flex-wrap: wrap; padding: 40px 5%; max-width: 1200px; margin: 0 auto; gap: 40px; }
+
+        /* Galería */
+        .product-gallery { flex: 1; min-width: 300px; }
+        .main-img-container { background: var(--bg-gray); border-radius: 15px; aspect-ratio: 1/1; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .main-img-container img { width: 100%; height: auto; object-fit: cover; }
+
+        /* Detalles de Compra */
+        .product-details { flex: 1; min-width: 300px; }
+        .brand-name { color: var(--text-light); text-transform: uppercase; font-size: 12px; letter-spacing: 2px; margin-bottom: 10px; }
+        .product-title { font-size: 36px; line-height: 1.1; margin-bottom: 15px; font-weight: 800; }
+        .price-row { font-size: 24px; font-weight: bold; margin-bottom: 25px; }
+        
+        /* Selector de Cantidad y Botón */
+        .purchase-actions { margin-top: 30px; }
+        .quantity-selector { display: inline-flex; border: 1px solid #ccc; border-radius: 5px; margin-bottom: 20px; }
+        .quantity-selector button { padding: 10px 15px; border: none; background: none; cursor: pointer; }
+        .quantity-selector input { width: 40px; text-align: center; border: none; font-weight: bold; }
+        
+        .add-to-cart { background: var(--primary-color); color: var(--white); width: 100%; padding: 18px; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: transform 0.2s; }
+        .add-to-cart:active { transform: scale(0.98); }
+
+        /* Secciones de Información (Grid de Beneficios) */
+        .features-grid { padding: 60px 5%; background: var(--white); display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .feature-card { padding: 30px; border-radius: 12px; border: 1px solid #eee; text-align: center; }
+        .feature-card h3 { margin-bottom: 15px; font-size: 20px; }
+        .feature-card p { color: var(--text-light); font-size: 14px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .product-section { padding: 20px 5%; }
+            .product-title { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="promo-bar">ENVÍO GRATIS EN TU PRIMER PEDIDO</div>
+
+    <header>
+        <div class="menu-icon">☰</div>
+        <div class="logo">NUTRIGUM</div>
+        <div class="nav-icons">
+            <span>🔍</span>
+            <span>🛒</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-section">
+            <div class="product-gallery">
+                <div class="main-img-container">
+                    <p style="color: #999;">[FOTO DEL PRODUCTO]</p>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <p class="brand-name">NUTRIGUM Performance</p>
+                <h1 class="product-title">Creatina en Gomitas</h1>
+                <div class="price-row">$XX.XXX</div>
+                
+                <p class="product-description">
+                    La forma más rica y práctica de consumir tu suplemento diario. 
+                    Potencia tu entrenamiento sin necesidad de polvos ni batidores.
+                </p>
+
+                <div class="purchase-actions">
+                    <div class="quantity-selector">
+                        <button>-</button>
+                        <input type="text" value="1">
+                        <button>+</button>
+                    </div>
+                    <button class="add-to-cart">AGREGAR AL CARRITO</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card">
+                <h3>⚡ Energía Pura</h3>
+                <p>Aumenta tu fuerza y resistencia en cada entrenamiento con la dosis justa.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🍓 Sabor Increíble</h3>
+                <p>Olvídate del sabor arenoso de la creatina convencional.</p>
+            </div>
+            <div class="feature-card">
+                <h3>✅ Calidad Certificada</h3>
+                <p>Ingredientes de alta pureza para resultados óptimos.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 40px; font-size: 12px; color: #999;">
+        © 2026 NUTRIGUM. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
